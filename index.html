@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nanthida Ramadas K — Portfolio</title>
+  <meta name="description" content="Portfolio of Nanthida Ramadas K, frontend developer and UI/UX designer." />
+
+  <style>
+    :root{--bg:#0f1724;--muted:#94a3b8;--accent:#7c3aed;--hover:#9333ea;--glass: rgba(255,255,255,0.04)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Inter, sans-serif;background:#071026;color:#e6eef8;line-height:1.6;scroll-behavior:smooth}
+    .container{width:100%;overflow-x:hidden}
+
+    header{position:fixed;top:0;left:0;width:100%;display:flex;align-items:center;justify-content:space-between;padding:14px 20px;background:rgba(0,0,0,0.6);z-index:1000}
+    .brand{display:flex;align-items:center;gap:10px}
+    .logo{width:40px;height:40px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#06b6d4);display:flex;align-items:center;justify-content:center;font-weight:700}
+
+    nav{position:fixed;top:0;left:-260px;width:240px;height:100%;background:#0b1220;transition:0.3s;padding:20px;z-index:1001}
+    nav.active{left:0}
+    nav a{display:block;color:var(--muted);text-decoration:none;padding:12px 0;border-bottom:1px solid rgba(255,255,255,0.05)}
+    nav a:hover{color:#fff}
+
+    #menuToggle{background:transparent;border:1px solid rgba(255,255,255,0.2);color:#fff;padding:8px 12px;border-radius:6px;cursor:pointer}
+
+    section{min-height:100vh;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:40px;text-align:center}
+    section h2{margin-bottom:24px;font-size:28px;color:#fff}
+
+    .card{max-width:900px;background:rgba(255,255,255,0.02);padding:30px;border-radius:12px;margin:20px auto;text-align:justify}
+
+    .box-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;width:100%;max-width:1000px}
+    .box{background:rgba(255,255,255,0.04);padding:20px;border-radius:12px;transition:0.3s}
+    .box:hover{background:var(--hover);transform:translateY(-6px);}
+    .box h3{margin-bottom:10px;font-size:20px;color:#fff}
+    .box p{color:var(--muted);font-size:14px}
+
+    .tag-grid{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+    .tag{background:rgba(255,255,255,0.08);padding:6px 12px;border-radius:999px;font-size:13px;color:#fff}
+
+    .social-links a{margin:0 10px;color:var(--accent);font-weight:600;text-decoration:none}
+    .social-links a:hover{color:#fff}
+
+    footer{padding:20px;text-align:center;color:var(--muted);font-size:14px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">NR</div>
+        <div>
+          <div style="font-weight:700">Nanthida Ramadas K</div>
+          <div style="font-size:12px;color:var(--muted)">Frontend Developer & UI/UX Designer</div>
+        </div>
+      </div>
+      <button id="menuToggle">☰ Menu</button>
+    </header>
+
+    <nav id="sideMenu">
+      <a href="#home">Home</a>
+      <a href="#about">About Me</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#extra">Extra Curricular</a>
+      <a href="#hobbies">Hobbies</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+      <section id="home">
+        <h1 style="font-size:36px;margin-bottom:10px">Hi, I'm Nanthida Ramadas K</h1>
+        <h3 style="font-size:20px;color:var(--muted)">A passionate Frontend Developer and UI/UX Designer</h3>
+      </section>
+
+      <section id="about">
+        <h2>About Me</h2>
+        <div class="card">
+          I’m a passionate Computer Science and Engineering undergraduate with a strong enthusiasm for crafting user-friendly and visually appealing digital experiences. My primary focus is on frontend development and UI/UX design, where I enjoy transforming ideas into interactive, responsive, and intuitive interfaces. Alongside this, I also explore backend development, which helps me build complete and functional applications.
+          <div class="social-links" style="margin-top:20px;text-align:center">
+            <a href="https://linkedin.com/in/nanthida-ramadas-k" target="_blank">LinkedIn</a>
+            <a href="https://github.com/nanthidaramadas" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="education">
+        <h2>Education</h2>
+        <div class="box-grid">
+          <div class="box">
+            <h3>Government Engineering College Wayanad</h3>
+            <p>B.Tech in Computer Science and Engineering<br>CGPA: 8.76</p>
+          </div>
+          <div class="box">
+            <h3>Government Higher Secondary School Erumapetty</h3>
+            <p>Higher Secondary<br>Percentage: 98.7%</p>
+          </div>
+          <div class="box">
+            <h3>Government Higher Secondary School Erumapetty</h3>
+            <p>Secondary Education</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2>Skills</h2>
+        <div class="box-grid">
+          <div class="box"><h3>Programming Languages</h3><p>C, Java, Python</p></div>
+          <div class="box"><h3>Web Development</h3><p>HTML, CSS, JavaScript</p></div>
+          <div class="box"><h3>App Development</h3><p>Flutter</p></div>
+          <div class="box"><h3>Tools</h3><p>Canva, Figma, VS Code</p></div>
+          <div class="box"><h3>Soft Skills</h3><p>Problem Solving, Creative Thinking</p></div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <div class="box-grid">
+          <div class="box">
+            <h3>Sanskrit Description Generator</h3>
+            <p>The Sanskrit Description Generator is a tool that automatically creates meaningful and grammatically correct descriptions in Sanskrit. It helps preserve the richness of the language while making Sanskrit more accessible for learning, research, and creative applications. (Machine Learning based system)</p>
+          </div>
+          <div class="box">
+            <h3>WhatsApp UI Clone (Flutter)</h3>
+            <p>Designed and developed the front-end UI structure of WhatsApp using Flutter during my internship. Built a tab layout for Chats, Status, and Calls, along with a responsive app bar and interactive icons, ensuring a clean and intuitive interface.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="extra">
+        <h2>Extra Curricular Activities</h2>
+        <div class="box-grid">
+          <div class="box"><h3>NSS Volunteer</h3><p>Actively volunteered in various community service initiatives under NSS.</p></div>
+          <div class="box"><h3>Youth Volunteer Certification</h3><p>Certified as a Youth Volunteer of My Bharat Viksit Bharat.</p></div>
+        </div>
+      </section>
+
+      <section id="hobbies">
+        <h2>Hobbies</h2>
+        <div class="box-grid">
+          <div class="box"><h3>Dancing</h3></div>
+          <div class="box"><h3>Music</h3></div>
+          <div class="box"><h3>Creative Designing</h3></div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <div class="box-grid">
+          <div class="box"><h3>Name</h3><p>Nanthida Ramadas K</p></div>
+          <div class="box"><h3>Location</h3><p>Kunnamkulam, Thrissur</p></div>
+          <div class="box"><h3>Email</h3><p><a href="mailto:nanthidaramadas@gmail.com" style="color:#fff">nanthidaramadas@gmail.com</a></p></div>
+          <div class="box"><h3>GitHub</h3><p><a href="https://github.com/nanthidaramadas" target="_blank" style="color:#fff">github.com/nanthidaramadas</a></p></div>
+          <div class="box"><h3>LinkedIn</h3><p><a href="https://www.linkedin.com/in/nanthida-ramadas-k" target="_blank" style="color:#fff">linkedin.com/in/nanthida-ramadas-k</a></p></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © <span id="year"></span> Nanthida Ramadas K — Portfolio
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const menuBtn = document.getElementById('menuToggle');
+    const sideMenu = document.getElementById('sideMenu');
+    menuBtn.addEventListener('click', () => {
+      sideMenu.classList.toggle('active');
+    });
+    document.querySelectorAll('nav a').forEach(link => {
+      link.addEventListener('click', () => {
+        sideMenu.classList.remove('active');
+      });
+    });
+  </script>
+</body>
+</html>
